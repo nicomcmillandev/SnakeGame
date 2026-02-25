@@ -23,5 +23,5 @@ Unlike standard console applications that require the user to press `Enter` for 
 3. Run the executable:
   ```bash 
   ./snake
-
-  
+```
+Controls: W (Up), A (Left), S (Down), D (Right).
